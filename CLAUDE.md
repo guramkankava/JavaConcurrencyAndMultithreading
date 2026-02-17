@@ -26,3 +26,5 @@ A learning/exploration project demonstrating Java concurrency and multithreading
 - **`synchronization`** — Demonstrates `synchronized` blocks/methods, including synchronized lambdas and thread-safe vs unsafe exchange patterns.
 
 Each package is a standalone example with its own entry point—there is no shared application framework connecting them.
+
+Examples are based on [Jakob Jenkov's Java Concurrency tutorials](https://jenkov.com/tutorials/java-concurrency/index.html).
